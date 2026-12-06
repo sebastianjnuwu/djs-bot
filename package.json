@@ -1,5 +1,5 @@
 {
-  "name": "SoulKitten",
+  "name": "djs-bot",
   "version": "02.05.2025",
   "private": true,
   "description": "simple discord bot",
@@ -49,10 +49,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/sebastianjnuwu/SoulKitten"
+    "url": "https://github.com/sebastianjnuwu/djs-bot"
   },
   "bugs": {
-    "url": "https://github.com/sebastianjnuwu/SoulKitten/issues"
+    "url": "https://github.com/sebastianjnuwu/djs-bot/issues"
   },
   "engines": {
     "npm": ">=8",
